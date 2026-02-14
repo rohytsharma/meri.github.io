@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meri</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <div class="card" id="card">
+        <div class="hero" id="hero" aria-hidden="true">
+          <div class="bear">ʕ•ᴥ•ʔ</div>
+          <div class="flowers">🌹🌹</div>
+        </div>
+
+        <h1 class="title" id="title"></h1>
+        <p class="text" id="text"></p>
+
+        <div class="actions" id="actions">
+          <button class="btn btn-primary" id="continueBtn" type="button">
+            Continue
+          </button>
+
+          <div class="proposal" id="proposal">
+            <div class="button-area" id="buttonArea">
+              <button class="btn btn-yes" id="yesBtn" type="button">Yes</button>
+              <button class="btn btn-no" id="noBtn" type="button">No</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress" aria-hidden="true">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+    </main>
+
+    <div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal">
+        <h2 class="modal-title" id="modalTitle">Yeahhhhhhhh congratulations</h2>
+        <p class="modal-text">You said yes.</p>
+        <button class="btn btn-primary" id="closeModalBtn" type="button">
+          Close
+        </button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
